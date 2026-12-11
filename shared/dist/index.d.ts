@@ -257,7 +257,7 @@ export interface CursorPage<T> {
 export interface ApiHealth {
     status: 'ok' | 'degraded';
     service: string;
-    mongo: 'up' | 'down' | 'unknown';
+    postgres: 'up' | 'down' | 'unknown';
     redis: 'up' | 'down' | 'unknown';
     timestamp: string;
 }
@@ -455,7 +455,7 @@ export interface LaunchSessionResult {
 export declare function sessionJoinPath(session: Pick<FeedbackSession, 'id' | 'type'>): string;
 /**
  * Which AI surfaces a knowledge article/document is eligible to ground.
- * Authoritative definition — the curated static KB (resona.knowledge.ts,
+ * Authoritative definition — the curated static KB (hr-nexus.knowledge.ts,
  * backend-only) re-exports this rather than defining its own copy.
  */
 export type KbSurface = 'describe' | 'assistant' | 'employee_discussion' | 'topics';
